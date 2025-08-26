@@ -5,27 +5,34 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kireka Hill Infant School | Home of Quality and Balanced Education</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --primary: #1a5276;
-            --secondary: #f1c40f;
-            --accent: #e74c3c;
-            --light: #ecf0f1;
-            --dark: #2c3e50;
-            --success: #27ae60;
+            --primary: #4e7bff;
+            --secondary: #ff6b8b;
+            --accent: #ffca3a;
+            --light: #f9f5ff;
+            --dark: #3a3a5c;
+            --success: #4cd97b;
         }
         
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
         
         body {
             line-height: 1.6;
-            color: #333;
-            background-color: #f9f9f9;
+            color: #444;
+            background-color: #fef9ff;
+            font-family: 'Comic Neue', cursive;
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4, h5 {
+            font-family: 'Fredoka', sans-serif;
+            color: var(--dark);
         }
         
         .container {
@@ -36,13 +43,13 @@
         
         /* Header Styles */
         header {
-            background: linear-gradient(135deg, var(--primary) 0%, #2c3e50 100%);
+            background: linear-gradient(135deg, var(--primary) 0%, #6a8fff 100%);
             color: white;
             padding: 1rem 0;
             position: sticky;
             top: 0;
             z-index: 100;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
         }
         
         .header-content {
@@ -56,9 +63,11 @@
             align-items: center;
         }
         
-        .logo img {
-            height: 60px;
+        .logo-icon {
+            font-size: 2.5rem;
+            color: #ffca3a;
             margin-right: 15px;
+            text-shadow: 2px 2px 0px #ff6b8b;
         }
         
         .logo-text {
@@ -69,6 +78,8 @@
         .logo h1 {
             font-size: 1.8rem;
             margin-bottom: 5px;
+            color: white;
+            text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.1);
         }
         
         .logo p {
@@ -89,7 +100,7 @@
             color: white;
             text-decoration: none;
             font-weight: 500;
-            transition: color 0.3s;
+            transition: all 0.3s;
             padding: 0.5rem 0;
             position: relative;
         }
@@ -98,11 +109,12 @@
             content: '';
             position: absolute;
             width: 0;
-            height: 2px;
+            height: 3px;
             bottom: 0;
             left: 0;
-            background-color: var(--secondary);
+            background-color: var(--accent);
             transition: width 0.3s;
+            border-radius: 3px;
         }
         
         nav ul li a:hover:after {
@@ -110,7 +122,7 @@
         }
         
         nav ul li a:hover {
-            color: var(--secondary);
+            color: var(--accent);
         }
         
         .mobile-menu-btn {
@@ -124,52 +136,67 @@
         
         /* Hero Section */
         .hero {
-            background: linear-gradient(rgba(26, 82, 118, 0.8), rgba(44, 62, 80, 0.8)), url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background: linear-gradient(rgba(78, 123, 255, 0.8), rgba(106, 143, 255, 0.8)), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" fill="%234e7bff"/><path d="M0 0L100 100" stroke="%236a8fff" stroke-width="2"/><path d="M100 0L0 100" stroke="%236a8fff" stroke-width="2"/></svg>');
             background-size: cover;
-            background-position: center;
             color: white;
             text-align: center;
-            padding: 5rem 1rem;
+            padding: 4rem 1rem;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero:before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 30px;
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 100' preserveAspectRatio='none'%3E%3Cpath d='M0,0 V100 H1000 V0 Z' fill='%23fef9ff'/%3E%3C/svg%3E");
+            background-size: 1000px 100px;
         }
         
         .hero h2 {
             font-size: 2.5rem;
-            margin-bottom: 1rem;
-            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+            margin-bottom: 1.5rem;
+            text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.1);
         }
         
         .hero p {
             font-size: 1.2rem;
             max-width: 800px;
-            margin: 0 auto 2rem;
+            margin: 0 auto 2.5rem;
         }
         
         .btn {
             display: inline-block;
-            background-color: var(--secondary);
+            background-color: var(--accent);
             color: var(--dark);
-            padding: 0.8rem 1.5rem;
+            padding: 0.8rem 1.8rem;
             border-radius: 50px;
             text-decoration: none;
             font-weight: 600;
             transition: all 0.3s;
-            border: 2px solid var(--secondary);
+            border: 2px solid var(--accent);
+            box-shadow: 0 4px 0 rgba(0, 0, 0, 0.1);
+            margin: 0.5rem;
         }
         
         .btn:hover {
             background-color: transparent;
-            color: var(--secondary);
+            color: var(--accent);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 0 rgba(0, 0, 0, 0.1);
         }
         
         .btn-outline {
             background-color: transparent;
-            color: var(--secondary);
-            border: 2px solid var(--secondary);
-            margin-left: 1rem;
+            color: var(--accent);
+            border: 2px solid var(--accent);
         }
         
         .btn-outline:hover {
-            background-color: var(--secondary);
+            background-color: var(--accent);
             color: var(--dark);
         }
         
@@ -189,43 +216,60 @@
             color: var(--primary);
             position: relative;
             display: inline-block;
-            padding-bottom: 10px;
+            padding-bottom: 15px;
         }
         
         .section-title h2:after {
             content: '';
             position: absolute;
             width: 50%;
-            height: 3px;
-            background-color: var(--secondary);
+            height: 4px;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
             bottom: 0;
             left: 25%;
+            border-radius: 4px;
         }
         
         .features-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
             gap: 2rem;
         }
         
         .feature-card {
             background-color: var(--light);
-            border-radius: 10px;
+            border-radius: 15px;
             overflow: hidden;
             transition: transform 0.3s, box-shadow 0.3s;
             text-align: center;
             padding: 2rem;
+            border: 2px solid #f0e6ff;
+            position: relative;
+        }
+        
+        .feature-card:before {
+            content: '';
+            position: absolute;
+            top: -10px;
+            left: -10px;
+            right: -10px;
+            bottom: -10px;
+            border: 2px dashed var(--primary);
+            border-radius: 20px;
+            opacity: 0.2;
+            pointer-events: none;
         }
         
         .feature-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            transform: translateY(-10px) rotate(2deg);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
         }
         
         .feature-icon {
             font-size: 3rem;
             color: var(--primary);
             margin-bottom: 1rem;
+            text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.1);
         }
         
         .feature-card h3 {
@@ -237,12 +281,27 @@
         .about {
             padding: 5rem 0;
             background: linear-gradient(to right, white 50%, var(--light) 50%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .about:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='2' fill='%234e7bff' fill-opacity='0.1'/%3E%3C/svg%3E");
+            z-index: 0;
         }
         
         .about-content {
             display: flex;
             flex-wrap: wrap;
             align-items: center;
+            position: relative;
+            z-index: 1;
         }
         
         .about-text {
@@ -254,34 +313,76 @@
         .about-image {
             flex: 1;
             min-width: 300px;
+            position: relative;
         }
         
         .about-image img {
             width: 100%;
-            border-radius: 10px;
-            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            border: 5px solid white;
+        }
+        
+        .about-image:before {
+            content: '';
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='40' fill='%23ffca3a' fill-opacity='0.3'/%3E%3C/svg%3E");
+            top: -20px;
+            left: -20px;
+            z-index: -1;
+        }
+        
+        .about-image:after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 80px;
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cpolygon points='40,0 80,80 0,80' fill='%23ff6b8b' fill-opacity='0.3'/%3E%3C/svg%3E");
+            bottom: -15px;
+            right: -15px;
+            z-index: -1;
         }
         
         /* Brass Band Section */
         .band {
             padding: 5rem 0;
-            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1511735111819-9a3f7709049c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background: linear-gradient(rgba(255, 107, 139, 0.8), rgba(255, 202, 58, 0.8)), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" fill="%23ff6b8b"/><circle cx="50" cy="50" r="40" fill="%23ffca3a" fill-opacity="0.5"/></svg>');
             background-size: cover;
             background-attachment: fixed;
             color: white;
             text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .band:before {
+            content: '🎵';
+            position: absolute;
+            font-size: 20rem;
+            opacity: 0.1;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 0;
         }
         
         .band h2 {
             font-size: 2.5rem;
-            margin-bottom: 1rem;
-            color: var(--secondary);
+            margin-bottom: 1.5rem;
+            color: white;
+            text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.2);
+            position: relative;
+            z-index: 1;
         }
         
         .band p {
             max-width: 800px;
-            margin: 0 auto 2rem;
+            margin: 0 auto 2.5rem;
             font-size: 1.1rem;
+            position: relative;
+            z-index: 1;
         }
         
         /* Contact Section */
@@ -305,19 +406,29 @@
             display: flex;
             align-items: flex-start;
             margin-bottom: 1.5rem;
+            background: var(--light);
+            padding: 1.5rem;
+            border-radius: 15px;
+            transition: transform 0.3s;
+        }
+        
+        .contact-item:hover {
+            transform: translateX(10px);
         }
         
         .contact-icon {
-            font-size: 1.5rem;
+            font-size: 1.8rem;
             color: var(--primary);
             margin-right: 1rem;
-            min-width: 30px;
+            min-width: 40px;
+            text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.1);
         }
         
         .contact-form {
-            background-color: var(--light);
-            padding: 2rem;
-            border-radius: 10px;
+            background: linear-gradient(135deg, var(--light) 0%, #e6f0ff 100%);
+            padding: 2.5rem;
+            border-radius: 20px;
+            border: 2px dashed var(--primary);
         }
         
         .form-group {
@@ -328,15 +439,25 @@
             display: block;
             margin-bottom: 0.5rem;
             font-weight: 500;
+            color: var(--dark);
         }
         
         .form-group input,
         .form-group textarea {
             width: 100%;
-            padding: 0.8rem;
-            border: 1px solid #ddd;
-            border-radius: 5px;
+            padding: 1rem;
+            border: 2px solid #e0d0ff;
+            border-radius: 10px;
             font-size: 1rem;
+            font-family: 'Comic Neue', cursive;
+            transition: all 0.3s;
+        }
+        
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: var(--primary);
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(78, 123, 255, 0.2);
         }
         
         .form-group textarea {
@@ -346,9 +467,21 @@
         
         /* Footer */
         footer {
-            background-color: var(--dark);
+            background: linear-gradient(135deg, var(--dark) 0%, #2a2a4a 100%);
             color: white;
             padding: 3rem 0 1rem;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        footer:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 10px;
+            background: linear-gradient(to right, var(--primary), var(--secondary), var(--accent));
         }
         
         .footer-content {
@@ -356,19 +489,23 @@
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
             gap: 2rem;
             margin-bottom: 2rem;
+            position: relative;
+            z-index: 1;
         }
         
         .footer-logo h2 {
-            color: var(--secondary);
+            color: var(--accent);
             margin-bottom: 1rem;
+            text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.2);
         }
         
         .footer-links h3,
         .footer-newsletter h3 {
-            color: var(--secondary);
+            color: var(--accent);
             margin-bottom: 1rem;
             position: relative;
             padding-bottom: 10px;
+            text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.2);
         }
         
         .footer-links h3:after,
@@ -376,10 +513,11 @@
             content: '';
             position: absolute;
             width: 50px;
-            height: 2px;
-            background-color: var(--secondary);
+            height: 3px;
+            background: linear-gradient(to right, var(--accent), var(--secondary));
             bottom: 0;
             left: 0;
+            border-radius: 3px;
         }
         
         .footer-links ul {
@@ -397,7 +535,8 @@
         }
         
         .footer-links ul li a:hover {
-            color: var(--secondary);
+            color: var(--accent);
+            padding-left: 5px;
         }
         
         .footer-newsletter p {
@@ -412,47 +551,87 @@
             flex: 1;
             padding: 0.8rem;
             border: none;
-            border-radius: 5px 0 0 5px;
+            border-radius: 10px 0 0 10px;
+            font-family: 'Comic Neue', cursive;
         }
         
         .newsletter-form button {
-            background-color: var(--secondary);
+            background-color: var(--accent);
             color: var(--dark);
             border: none;
-            padding: 0 1rem;
-            border-radius: 0 5px 5px 0;
+            padding: 0 1.2rem;
+            border-radius: 0 10px 10px 0;
             cursor: pointer;
             font-weight: 600;
+            transition: all 0.3s;
+        }
+        
+        .newsletter-form button:hover {
+            background-color: var(--secondary);
+            color: white;
         }
         
         .social-icons {
             display: flex;
-            margin-top: 1rem;
+            margin-top: 1.5rem;
         }
         
         .social-icons a {
             display: flex;
             align-items: center;
             justify-content: center;
-            width: 40px;
-            height: 40px;
+            width: 45px;
+            height: 45px;
             background-color: rgba(255, 255, 255, 0.1);
             border-radius: 50%;
             margin-right: 1rem;
             color: white;
             text-decoration: none;
             transition: all 0.3s;
+            font-size: 1.2rem;
         }
         
         .social-icons a:hover {
-            background-color: var(--secondary);
+            background-color: var(--accent);
             color: var(--dark);
+            transform: translateY(-5px);
         }
         
         .copyright {
             text-align: center;
             padding-top: 2rem;
             border-top: 1px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+            z-index: 1;
+        }
+        
+        /* Decorative Elements */
+        .bubble {
+            position: absolute;
+            border-radius: 50%;
+            background: linear-gradient(135deg, rgba(255, 202, 58, 0.3) 0%, rgba(255, 107, 139, 0.3) 100%);
+            z-index: 0;
+        }
+        
+        .bubble-1 {
+            width: 100px;
+            height: 100px;
+            top: 10%;
+            left: 5%;
+        }
+        
+        .bubble-2 {
+            width: 150px;
+            height: 150px;
+            bottom: 15%;
+            right: 5%;
+        }
+        
+        .bubble-3 {
+            width: 80px;
+            height: 80px;
+            top: 40%;
+            right: 15%;
         }
         
         /* Responsive Design */
@@ -518,15 +697,30 @@
                 padding-right: 0;
                 margin-bottom: 2rem;
             }
+            
+            .contact-item {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .contact-icon {
+                margin-right: 0;
+                margin-bottom: 1rem;
+            }
         }
     </style>
 </head>
 <body>
+    <!-- Decorative bubbles -->
+    <div class="bubble bubble-1"></div>
+    <div class="bubble bubble-2"></div>
+    <div class="bubble bubble-3"></div>
+    
     <!-- Header -->
     <header>
         <div class="container header-content">
             <div class="logo">
-                <i class="fas fa-school" style="font-size: 2.5rem; color: var(--secondary); margin-right: 15px;"></i>
+                <div class="logo-icon">🏫</div>
                 <div class="logo-text">
                     <h1>KIREKA HILL INFANT SCHOOL</h1>
                     <p>Mixed Day & Boarding | Home of Quality and Balanced Education</p>
@@ -553,8 +747,8 @@
     <!-- Hero Section -->
     <section class="hero" id="home">
         <div class="container">
-            <h2>Welcome to Kireka Hill Infant School</h2>
-            <p>Providing quality and balanced education for a brighter future. Where young minds are nurtured to become responsible citizens.</p>
+            <h2>Welcome to Kireka Hill Infant School 🎓</h2>
+            <p>Where young minds blossom with quality education and joyful learning experiences! Our caring environment nurtures creativity and curiosity.</p>
             <a href="#admissions" class="btn">Enroll Now</a>
             <a href="#contact" class="btn btn-outline">Contact Us</a>
         </div>
@@ -616,7 +810,7 @@
     <!-- Brass Band Section -->
     <section class="band" id="band">
         <div class="container">
-            <h2>Our Renowned Brass Band</h2>
+            <h2>Our Renowned Brass Band 🎺</h2>
             <p>Kireka Hill Infant School boasts one of the best brass bands in the region. Our talented young musicians have performed at numerous events, ceremonies, and functions, adding color and entertainment to every occasion.</p>
             <p>Book our brass band for your next event, celebration, or function. We offer competitive rates and professional performance that will make your event memorable.</p>
             <a href="#contact" class="btn">Book Our Band</a>
@@ -757,6 +951,14 @@
                 navMenu.classList.remove('active');
             });
         });
+        
+        // Add fun animations to elements on scroll
+        document.addEventListener('DOMContentLoaded', function() {
+            const features = document.querySelectorAll('.feature-card');
+            features.forEach((feature, index) => {
+                feature.style.transitionDelay = `${index * 0.1}s`;
+            });
+        });
     </script>
 </body>
-</html>
+    </html>
